@@ -1,5 +1,5 @@
 ### Hi there 👋
-I'm Paweł, a 3rd-year Computer Science student at AGH University of Krakow. I'm particularly interested in full-stack development and I believe in learning by doing, which is what I'm doing here on GitHub... I build stuff with:
+I'm Paweł, a Computer Science student at AGH University of Krakow. I'm particularly interested in full-stack development and I believe in learning by doing, which is what I'm doing here on GitHub... I build stuff with:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
